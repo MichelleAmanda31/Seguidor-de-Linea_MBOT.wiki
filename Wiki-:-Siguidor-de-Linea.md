@@ -1,6 +1,6 @@
 __Wiki del Sistema de Seguimiento de Línea Autónomo__
 
-****1. Introducción: ****
+****1. Introducción**** :
 El presente proyecto consiste en el desarrollo de un robot seguidor de línea autónomo basado en visión artificial y control en tiempo real. El sistema se encuentra dividido en dos módulos principales: una Raspberry Pi encargada del procesamiento de imágenes y un controlador MegaPi basado en el microcontrolador ATmega2560, programado mediante FreeRTOS. La Raspberry Pi captura imágenes utilizando una cámara USB y procesa la información mediante técnicas de visión artificial para determinar la posición de la línea de seguimiento. Posteriormente calcula un ángulo de corrección y una dirección de movimiento, los cuales son enviados al MegaPi mediante comunicación serial UART. Por su parte, el MegaPi recibe los datos enviados por la Raspberry Pi, controla los motores del robot y ejecuta algoritmos de corrección de trayectoria. Además, incorpora un sistema de detección de obstáculos mediante interrupciones que permite realizar maniobras de recuperación de manera automática.
 
 ****2. Procesamiento de Imagen en Raspberry Pi****
